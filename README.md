@@ -2,8 +2,8 @@
 
 | Identitas | Keterangan |
 |---|---|
-| **Nama lengkap** | ISI_NAMA_LENGKAP |
-| **Kelas** | ISI_KELAS |
+| **Nama lengkap** | muhammad dhafi alaytri |
+| **Kelas** | 1b |
 
 ## 1. Ringkasan proyek
 
@@ -148,5 +148,4 @@ id     nama ruang           kapasitas  jml pengawas    rasio (pst/pgw)
 | [Linear Search, GeeksforGeeks](https://www.geeksforgeeks.org/linear-search/) | Konsep linear search pada `cariruanglinearsearch()` |
 | [fgets, cppreference](https://en.cppreference.com/w/c/io/fgets) | Pembacaan input satu baris untuk nama ruang pada `main()` dan `tambahruangujian()` |
 | [strcspn, cppreference](https://en.cppreference.com/w/c/string/byte/strcspn) | Menghapus karakter newline dari hasil `fgets` |
-| [strstr, cppreference](https://en.cppreference.com/w/c/string/byte/strstr) | Mencocokkan kata kunci dengan nama ruang pada `cariruanglinearsearch()` |
-| Claude (Anthropic), asisten AI | Bantuan penulisan dokumentasi README. Rincian lengkap di [docs/penggunaan-ai.pdf](docs/penggunaan-ai.pdf) |
+| [strstr, cppreference](https://en.cppreference.com/w/c/string/byte/strstr) | Mencocokkan kata kunci dengan nama ruang pada `cariruanglinearsearch()` 
