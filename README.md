@@ -2,7 +2,7 @@
 
 | Identitas | Keterangan |
 |---|---|
-| **Nama lengkap** | muhammad dhafi alaytri |
+| **Nama lengkap** | muhammad dhafi alytri |
 | **Kelas** | 1b |
 
 ## 1. Ringkasan proyek
@@ -41,13 +41,6 @@ Semua kode berada di `ISI_PATH_FILE` (contoh: `src/main.c`).
 | **Percabangan dan perulangan** | Menu utama memakai `do-while` dan `switch-case` | `main()` |
 
 ## 4. Lingkungan dan cara menjalankan
-
-| Aspek | Keterangan |
-|---|---|
-| **Sistem operasi** | ISI_SISTEM_OPERASI |
-| **Compiler** | ISI_COMPILER_DAN_VERSI |
-| **Perintah kompilasi** | `gcc ISI_PATH_FILE -o program -Wall` |
-| **Cara menjalankan** | ISI_CARA_MENJALANKAN (contoh: `./program` atau `program.exe`) |
 
 ### Contoh penggunaan
 
@@ -113,22 +106,11 @@ id     nama ruang           kapasitas  jml pengawas    rasio (pst/pgw)
 103    lab komputer 1       40         3               13.33          
 ```
 
-## 5. Dokumentasi di repositori
-
-| Dokumen | Link file |
-|---|---|
-| Usulan masalah | [docs/usulan-masalah.pdf](docs/usulan-masalah.pdf) |
-| Rancangan | [docs/rancangan.pdf](docs/rancangan.pdf) |
-| Laporan | [docs/laporan.pdf](docs/laporan.pdf) |
-| Pengujian | [docs/pengujian.pdf](docs/pengujian.pdf) |
-| Catatan proses | [docs/catatan-proses.pdf](docs/catatan-proses.pdf) |
-| Pernyataan penggunaan AI | [docs/penggunaan-ai.pdf](docs/penggunaan-ai.pdf) |
-
-## 6. Video presentasi
+## 5. Video presentasi
 
 [Tonton video presentasi](ISI_LINK_VIDEO)
 
-## 7. Keterbatasan program
+## 6. Keterbatasan program
 
 - Data hanya disimpan di memori. Semua data yang ditambahkan hilang saat program ditutup, lalu program kembali memuat 5 data contoh.
 - Kapasitas maksimal 20 data ruang ujian.
@@ -140,7 +122,7 @@ id     nama ruang           kapasitas  jml pengawas    rasio (pst/pgw)
 - Input pada menu tambah data belum divalidasi sepenuhnya (misalnya kapasitas negatif atau huruf pada kolom angka).
 - Program tidak mengatur jadwal ujian, nama peserta, maupun nama pengawas.
 
-## 8. Sumber pustaka dan kode yang digunakan
+## 7. Sumber pustaka dan kode yang digunakan
 
 | Sumber | Bagian yang digunakan |
 |---|---|
